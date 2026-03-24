@@ -1,0 +1,479 @@
+
+.main{
+    margin-left: 550px ;
+    border: 5px solid black;
+    width: 380px;
+    height: 700px;
+    border-radius: 30px;
+    position: relative;
+    overflow: hidden;
+    background-color: #0F172A;
+}
+.camera{
+    width: 100%;
+    height: 20px;
+   /* border: 2px solid black;*/
+    border-radius: 20px 20px 0px 0px;
+    position: relative;
+    background-color: black;
+
+}
+.cam1{
+   width: 20px;
+   height: 20px;
+   /*border: 2px solid white;*/
+   border-radius: 50%;
+   position: absolute;
+   left: 176px;
+   background-color: white;
+
+}
+.inside-cam{
+     width: 9px;
+    height: 9px;
+    border-radius: 50px;
+    background-color: black;
+    position: absolute;
+    left: 25%;
+    bottom: 30%;
+}
+
+.charge{
+    position: absolute;
+    right: 15px;
+    top : 0px;
+    color:white;
+}
+.chargingsymbole{
+    position: absolute;
+    right: 35px;
+    color: white;
+}
+.signal{
+    position: absolute;
+    right: 55px;
+    color: white;
+}
+.signal1{
+    position: absolute;
+    right: 75px;
+    color: white;
+}
+.gb{
+   position: absolute;
+   right: 95px;
+   color: white;
+}
+.time{
+    position: absolute;
+    left: 10px;
+    color: white;
+}
+.whatsmeassage{
+    position: absolute;
+    left: 60px;
+    color: white;
+}
+.meassage{
+    position: absolute;
+    left: 80px;
+    color: white;
+}
+.phone{
+    position: absolute;
+    left: 100px;
+    color: white;
+}
+.header{
+    width: 100%;
+    height: 67px;
+   /* border: 2px solid black;*/
+    position: relative;
+    background-color: #232323;
+}
+.arrow{
+  position: absolute;
+  left: 13px;
+  top : 23px;
+  font-size: 20px;
+  font-weight: 20px;
+  color: white;
+}
+.dp{
+    width: 50px;
+    height: 50px;
+    /*border: 2px solid black;*/
+    position: absolute;
+    left : 40px;
+    top : 6px;
+    border-radius: 20%;
+    color: white;
+    display: inline-block;
+}
+.name{
+    position: absolute;
+    left: 120px;
+    color: white;
+}
+.number{
+    position: absolute;
+    left: 120px;
+    top : 40px;
+    color: white;
+}
+.clock{
+    position: absolute;
+     right: 70px;
+     top: 15px;
+     font-size: 30px;
+     color: white;
+}
+.question{
+    position: absolute;
+    right: 20px;
+    top : 15px;
+    font-size: 30px;
+color: white;
+}
+img{
+    width: 100%;
+    border-radius: 20%;
+}
+input{
+      width: 100%;
+     box-sizing: border-box;
+     height: 60px;
+     position: absolute;
+     top : 630px;
+     bottom: 0;
+     left:0;
+     right: 0;
+     border-radius: 0px 0px 10px 10px;
+     background-color: #2D1B4E;
+     
+     
+     
+}
+input::placeholder {
+    font-size: 18px;   
+    color: gray;      
+}
+.imagebottom{
+    position: absolute;
+    top : 644px;
+    left: 210px;
+    font-size: 30px;
+}
+.plus{
+    position: absolute;
+    top: 644px;
+    left: 270px;
+    font-size: 30px;
+}
+.send{
+    position: absolute;
+    top: 644px;
+    left: 320px;
+    font-size: 30px;
+}
+.mainbody{
+    width: 100%;
+    height: 900px;
+   /* border: 2px solid black;*/
+overflow-y: scroll;
+    scrollbar-width: none;
+   
+}
+.date{
+    
+    position: sticky;
+    top: 0;
+    background-color: white;
+    text-align: center;
+    z-index: 10;
+    margin-top: 10px;
+    font-size: 20px;
+}
+.mainbody1{
+    width: 100%;
+    height: 550px;
+  /*  border: 2px solid black;*/
+    overflow-y: scroll;
+    overflow-x: hidden;
+  
+    scrollbar-width: none;
+    background-color: #181818;
+    flex-direction: column;
+    
+}
+.row1{
+    width: 100%;
+    /*height ni change chesthunanu*/
+    height: auto;
+    margin-top: 20px;
+    /*border: 2px solid black;*/
+    display: inline-block;
+    
+}
+.col1{
+    width: 50px;
+    height: 50px;
+    /*border: 2px solid black;*/
+    margin-top: 5px;
+    margin-left: 5px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.amountbox{
+    width: 200px;
+    height: 77px;
+   /* border: 2px solid black;*/
+    margin-left: 60px;
+    margin-top: -65px;
+    border-radius: 10px;
+    background-color: black;
+    /*display: inline-block;*/
+}
+.money{
+    margin-top: -18px;
+    margin-left: 17px;
+    font-size: 20px;
+    color:white
+}
+.check{
+    margin-left: 7px;
+    margin-top: -70px;
+    display: inline-block;
+    color: white;
+}
+.checkboxcolor{
+    width: 10px;
+    height: 10px;
+   /* border: 2px solid black;*/
+    border-radius: 50%;
+    background-color: greenyellow;
+    margin-top:  px;
+    margin-left: 25px;
+    display: inline-block;
+}
+.bigcheck{
+    width: 35px;
+    height: 35px;
+    /*border: 2px solid black;*/
+    border-radius: 50%;
+   background-color: blue;
+   margin-left: 150px;
+   margin-top: -85px;
+   text-align: center;
+   line-height: 35px;
+   color: white;
+   font-size: 20px;
+   
+  
+
+}
+.time12{
+    color:white;
+    margin-left: 150px;
+    margin-top: 10px;
+    font-size: 10px;
+}
+.row2{
+    width: 100%;
+    /*height increage 85 to 110*/
+    height: 110px;
+    margin-top: 20px;
+   /* border: 2px solid black;*/
+    display: inline-block;
+    position: relative;
+    
+}
+ .leftamount{
+    width: 200px;
+    height: 77px;
+   /* border: 2px solid black;*/
+    margin-left: 100px;
+    border-radius: 10px;
+    background-color: blue;
+ }
+.amountleft{
+    font-size: 20px;
+    margin-top: -12px;
+    margin-left: 12px;
+    color:white;
+}
+.meassageleft{
+    color:white;
+    margin-left: 10px;
+    margin-top: 2px;
+    display: inline-block;
+}
+.leftcheck{
+    width: 10px;
+    height: 10px;
+   /* border: 2px solid black;*/
+    background-color: greenyellow;
+    border-radius: 50%;
+    margin-left: 26px;
+    margin-top: 0px;
+    display: inline-block;
+    
+}
+.insidetime{
+    color:white;
+    font-size: 10px;
+    margin-left: 140px;
+   /* display: inline-block;*/
+    margin-top: -22px;
+}
+.ineerside{
+    width: 35px;
+    height: 35px;
+    /*border: 2px solid black;*/
+    border-radius: 50%;
+    background-color:  black;
+    margin-left: 145px;
+    /*change -65 to -55*/
+    margin-top: -55px;
+    line-height: 35px;
+    font-size: 20px;
+}
+.insidearrow{
+    color:white;
+    text-align: center;
+   /* display: block;*/
+    margin-top: 70px;
+   
+}
+.imageinner{
+    width: 50px;
+    height: 90px;
+    margin-top: -90px;
+    margin-left: 210px;
+}
+
+
+
+
+
+
+.row3{
+    width: 100%;
+   /*height ni change chesthunanu*/
+    height: auto;
+    margin-top: 20px;
+   /* border: 2px solid black;*/
+    display: inline-block;
+    
+}
+.row4{
+    width: 100%;
+    height: 80px;
+    margin-top: 20px;
+    /*border: 2px solid black;*/
+    display: inline-block;
+}
+
+    .row5{
+    width: 100%;
+   /*height ni change chesthunanu*/
+    height: auto;
+    margin-top: 20px;
+    /*border: 2px solid black;*/
+    display: inline-block;
+}
+.row6{
+     width: 100%;
+    /*height ni change chesthunanu*/
+    height: auto;
+    margin-top: 20px;
+    /*border: 2px solid black;*/
+    display: inline-block;
+}
+.row7{
+     width: 100%;
+    /*height ni change chesthunanu*/
+    height: auto;
+    margin-top: 20px;
+    /*border: 2px solid black;*/
+   display: inline-block;
+}
+.row8{
+     width: 100%;
+    /*height ni change chesthunanu*/
+    height: auto;
+    margin-top: 20px;
+   /* border: 2px solid black;*/
+    display: inline-block;
+}
+.date2{
+    
+    position: sticky;
+    top: 0px;
+    background-color: #181818;
+    text-align: center;
+    z-index: 10;
+    margin-top: 10px;
+    font-size: 20px;
+    color:white;
+} 
+.amountbox{
+    /*ikkada change-85 to -65*/
+    margin-top: -85px;
+}
+.imageinner{
+    margin-top: -30px;
+}
+.day-group{
+    
+}
+.insidearrow{
+    margin-top: 12px;
+}
+/*change this property with -60*/
+/*.amountleft1{
+    margin-top: -60px;
+}*/
+.insidearrow{
+    margin-top: -20px;
+}
+.date{
+    background-color:#181818;
+    color:white;
+    
+}
+.lost{
+    width: 100%;
+    height: 50px;
+}
+.end2{
+    border: 2px dashed white;
+    width: 100px;
+    height: 25px;
+    color: white;
+    border-radius: 20px;
+    margin-left: 95px;
+    margin-top: 45px;
+    padding-left: 10px;
+}
+.end3{
+    border: 2px dashed white;
+    width: 90px;
+    height: 25px;
+    color: white;
+    border-radius: 20px;
+    margin-left: 210px;
+    margin-top: -45px;
+    padding-left: 20px;
+}
+.end4{
+    border: 2px dashed white;
+    width: 30px;
+    height: 25px;
+    color: white;
+    border-radius: 20px;
+    margin-left: 330px;
+    margin-top: -45px;
+    padding-left: 10px;
+}
